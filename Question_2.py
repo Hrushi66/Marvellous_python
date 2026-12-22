@@ -1,12 +1,16 @@
-a = 10  
-b = 10
-c = [10]
-d = [10]
-print(id(a)==id(b))
-print("id of variable a", id(a))
-print("id of variable b", id(b))
-print("id of variable c", id(c))
-print("id of variable d", id(d))
+def ChkGreater(No1,No2):
+    return No1 > No2
 
-# id of variale a and b will be same because both are pointing to same object in memory.
-# id of variable c and d will be different because both are pointing to different objects in memory.
+def main():
+    A = 10
+    B = 20
+
+    Result = ChkGreater(A,B)
+
+    if Result == True:
+        print(f"{A} is Greater...")
+    else:
+        print(f"{B} is Greater...")
+
+if __name__ =="__main__":
+    main()

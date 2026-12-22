@@ -1,14 +1,8 @@
-a=10
-b=10.2
-c="hello"
-print("value oa a:",a)
-print("value oa b:",b)
-print("value of c:",c)
+def Display():
+    print("Jay Ganesh")
 
-print("Data type of a:",type(a))
-print("Data type of b:",type(b))
-print("Data type of c:",type(c))
+def main():
+    Display()
 
-print("id of variable a",id(a))
-print("id of variable b",id(b))
-print("id of variable c",id(c))
+if __name__ == "__main__":
+    main()
