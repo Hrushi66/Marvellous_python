@@ -1,12 +1,8 @@
-def Table(No):
-
-    for i in range(1,11):
-        print(f"{No} * {i} =", No*i)
+def Display():
+    print("Jay Ganesh")
 
 def main():
-    A = int(input("enter a number:"))
-
-    Table(A)
+    Display()
 
 if __name__ == "__main__":
     main()

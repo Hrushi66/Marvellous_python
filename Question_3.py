@@ -1,24 +1,11 @@
-def Fact_num(No):
-
-    if No == 0 or No == 1:
-        return 1
-    
-    Result = 1
-    
-    for i in range(No,0,-1):
-        Result = Result * i
-
-    return Result
+def Square(No):
+    return No*No
 
 def main():
-    A = int(input("enter a number:"))
+    A = int(input("enter number:"))
 
-    Ans=Fact_num(A)
-
-    if Ans==1:
-        print("Factoria of given number is:",Ans)
-    else:
-        print("Factoria of given number is:",Ans)   
+    Ans = Square(A)
+    print(Ans)
 
 if __name__ == "__main__":
     main()
