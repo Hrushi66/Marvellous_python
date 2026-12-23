@@ -1,16 +1,15 @@
-def ChkGreater(No1,No2):
-    return No1 > No2
+def Natural_sum(No):
+    sum = 0
+    for i in range(No+1):
+        sum = sum + 1
+
+    return sum
 
 def main():
-    A = 10
-    B = 20
+    A = int(input("enter a  number:"))
 
-    Result = ChkGreater(A,B)
+    Ans = Natural_sum(A)
+    print(f"sum of Natural numbers upto {A} is :",Ans)
 
-    if Result == True:
-        print(f"{A} is Greater...")
-    else:
-        print(f"{B} is Greater...")
-
-if __name__ =="__main__":
-    main()
+if __name__ == "__main__":
+    main
