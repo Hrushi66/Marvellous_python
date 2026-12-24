@@ -1,27 +1,18 @@
-def prime(No):
-
-    if(No == 1 or No==0):
-        print("Number is not prime")
-        return 
-
-    if No == 2:
-        print("Number is prime")
-        return 
-
-    value = 0
-    for i in range(2,No):
-        if(No%i == 0):
-            value = value+1
-
-    if(value>0):
-        print("Number is not prime")
+def Char_check(char):
+    if(char=="A" or char=="a" or char=="E" or char=="e" or char=="I" or char=="i" or char=="O" or char=="o" or char=="U" or char=="u" ):
+        return True
     else:
-        print("Number is prime")
+        return False
 
 def main():
-    A = int(input("Enter a number:"))
-    prime(A)
+
+    A = input("enter a character:")
+    Ans = Char_check(A)
+
+    if(Ans):
+        print("Vowel")
+    else:
+        print("Consonant")
 
 if __name__ == "__main__":
     main()
-
