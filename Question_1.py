@@ -1,18 +1,13 @@
-def Char_check(char):
-    if(char=="A" or char=="a" or char=="E" or char=="e" or char=="I" or char=="i" or char=="O" or char=="o" or char=="U" or char=="u" ):
-        return True
-    else:
-        return False
+def Rectangle(Len,Wid):
+    return Len*Wid
 
 def main():
 
-    A = input("enter a character:")
-    Ans = Char_check(A)
+    Length = int(input("enter Length:"))
+    Width = int(input("enter Width:"))
 
-    if(Ans):
-        print("Vowel")
-    else:
-        print("Consonant")
+    Ans = Rectangle(Length,Width)
+    print("Area of Rectangle is :",Ans)
 
-if __name__ == "__main__":
+if __name__ =="__main__":
     main()

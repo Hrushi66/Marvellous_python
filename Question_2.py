@@ -1,14 +1,11 @@
-def Factor(No):
-
-    print("Factors of given number are:")
-    for i in range(1,No+1):
-        if(No%i == 0):
-            print(i)
-
+def Circle(rad,pi=3.14):
+    Area = pi*rad*rad
+    return Area
 def main():
 
-    A = int(input("enter a number:"))
-    Factor(A)
+    radius = int(input("enter the radius of the circle:"))
+    Ans = Circle(radius)
+    print("Area of Circle is :",Ans)
 
-if __name__ == "__main__":
+if __name__ =="__main__":
     main()

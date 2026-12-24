@@ -1,11 +1,23 @@
-def Start(No):
-    for i in range(1,No+1):
-        print(i)
-        
+def Binary_num(No):
+    binary = ""
+
+    if No == 0:
+        binary = "0"
+        return binary
+    
+    else:
+        while No!=0:
+            binary = str(No%2) + binary
+            No = No//2
+
+        return binary
+
 def main():
-
+    
     A = int(input("enter a number:"))
-    Start(A)
+    Ans = Binary_num(A)
 
-if __name__ == "__main__":
+    print("Binary Equivalent:",Ans)
+
+if __name__ =="__main__":
     main()
